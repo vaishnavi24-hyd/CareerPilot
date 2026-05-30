@@ -1,0 +1,23 @@
+```gitignore
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# Environment
+.env
+
+# Uploads
+uploads/
+backend/uploads/
+
+# Chroma
+chroma_db/
+
+# Mac
+.DS_Store
+```
